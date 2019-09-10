@@ -6,7 +6,7 @@ Just as a start here are the notes from the CHANGELOG - I specifically welcome a
 
 * BREAKING CHANGE: Every API call returns a Promise now (and thus no more Android constructor with async boolean argument)
   * This was required to improve module load speed, handle dynamic values, and release the main queue for iOS
-  * If you *must* have a synchronous call, use the parallel APIs labelled xxxSync()
+  * If you *must* have a synchronous call (like during app bootstrap), use the parallel synchronous APIs labelled xxxSync()
 * BREAKING CHANGE: Every API call with acronyms ('getIP', 'getABI' etc) follows pure camel-case now (e.g. 'getIp', 'getAbi')
   * This naming style is a consensus standard. Previously APIs here were half one way half the other. Now they are consistent
   * isAirPlaneMode -> isAirplaneMode
@@ -25,8 +25,8 @@ Just as a start here are the notes from the CHANGELOG - I specifically welcome a
 * BREAKING CHANGE: Android getBuildNumber returns string like iOS (react-native-community/react-native-device-info/pull/648)
 * BREAKING CHANGE: remove is24Hour, getTimezone, isAutoTimeZone and isAutoDateAndTime, getDeviceLocale, getDeviceCountry, getPreferredLocales
   * This was the result of a survey. It removes API duplication in the react-native-community modules
-  * Related PR (merged now): react-native-community/react-native-localize/pull/65
-  * Use yarn to add a dependency to react-native-localize git source https://github.com/react-native-community/react-native-localize.git and reference their new APIs usesAutoTimeZone + usesAutoDateAndTime (this should be released soon)
+  * This is released in react-native-localize 1.2.0 - their README has the APIs to use
+native-localize.git and reference their new APIs usesAutoTimeZone + usesAutoDateAndTime (this should be released soon)
 * BREAKING CHANGE: iOS switch deprecated WebView for WebKit / getUserAgent returns Promise (react-native-community/react-native-device-info/pull/757)
   * The change from WebView to WebKit was required as the API is being removed from the iOS platform
 * BREAKING CHANGE: if an API is platform-specific, all non-implementing platforms will return standard values of -1, false, or 'unknown' depending on return type
