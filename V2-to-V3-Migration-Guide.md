@@ -12,7 +12,7 @@ Just as a start here are the notes from the CHANGELOG - I specifically welcome a
   * isAirPlaneMode -> isAirplaneMode
   * getIPAddress -> getIpAddress
   * getMACAddress -> getMACAddress
-  * getAPILevel -> GetApiLevel
+  * getAPILevel -> getApiLevel
   * getBaseOS -> getBaseOs
   * getInstanceID -> getInstanceId
   * getUniqueID -> getUniqueId
