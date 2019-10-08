@@ -11,7 +11,7 @@ Just as a start here are the notes from the CHANGELOG - I specifically welcome a
   * This naming style is a consensus standard. Previously APIs here were half one way half the other. Now they are consistent
   * isAirPlaneMode -> isAirplaneMode
   * getIPAddress -> getIpAddress
-  * getMACAddress -> getMACAddress
+  * getMACAddress -> getMacAddress
   * getAPILevel -> getApiLevel
   * getBaseOS -> getBaseOs
   * getInstanceID -> getInstanceId
